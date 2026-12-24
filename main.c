@@ -53,7 +53,7 @@ int main(void)
     {
         printf("MASTERCARD\n");
     }
-    else if (truncate(company_check) == 40)
+    else if (truncate(company_check) == 4)
     {
         printf("VISA\n");
     }
